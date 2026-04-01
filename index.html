@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>solve</title>
+</head>
+<body>
+    <script>
+        let a = parseFloat(prompt("请输入 a"));
+        let b = parseFloat(prompt("请输入 b"));
+        let c = parseFloat(prompt("请输入 c"));
+
+        let delta = b * b - 4 * a * c;
+        let x1 = (-b + Math.sqrt(delta)) / (2 * a);
+        let x2 = (-b - Math.sqrt(delta)) / (2 * a);
+
+        alert("x1 = " + x1 + "\nx2 = " + x2);
+        console.log("x1 = " + x1);
+        console.log("x2 = " + x2);
+    </script>
+</body>
+</html>
